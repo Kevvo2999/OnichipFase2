@@ -1,0 +1,294 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Onichip\\Onichip\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|c:\\onichip\\onichip\\onichip\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|solutionrelative:onichip\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|C:\\Onichip\\Onichip\\onichip\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|solutionrelative:onichip\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|C:\\Onichip\\Onichip\\onichip\\controllers\\mascotascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|solutionrelative:onichip\\controllers\\mascotascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|C:\\Onichip\\Onichip\\onichip\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|solutionrelative:onichip\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|C:\\Onichip\\Onichip\\onichip\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|solutionrelative:onichip\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|C:\\Onichip\\Onichip\\onichip\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|solutionrelative:onichip\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|C:\\Onichip\\Onichip\\onichip\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|solutionrelative:onichip\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|C:\\Onichip\\Onichip\\onichip\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|solutionrelative:onichip\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|C:\\Onichip\\Onichip\\onichip\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|solutionrelative:onichip\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|C:\\Onichip\\Onichip\\onichip\\views\\usuarios\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|solutionrelative:onichip\\views\\usuarios\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|C:\\Onichip\\Onichip\\onichip\\views\\usuarios\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|solutionrelative:onichip\\views\\usuarios\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|C:\\Onichip\\Onichip\\onichip\\content\\navbar.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|solutionrelative:onichip\\content\\navbar.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|C:\\Onichip\\Onichip\\onichip\\migrations\\202511201254188_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|solutionrelative:onichip\\migrations\\202511201254188_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|C:\\Onichip\\Onichip\\onichip\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|solutionrelative:onichip\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|C:\\Onichip\\Onichip\\onichip\\models\\onichipdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|solutionrelative:onichip\\models\\onichipdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|C:\\Onichip\\Onichip\\onichip\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|solutionrelative:onichip\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|C:\\Onichip\\Onichip\\onichip\\models\\mascota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19D5E822-B65F-4980-8FF5-09BAD69230B0}|Onichip\\Onichip.csproj|solutionrelative:onichip\\models\\mascota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Onichip\\Onichip\\Onichip\\Views\\Usuarios\\Register.cshtml",
+              "RelativeDocumentMoniker": "Onichip\\Views\\Usuarios\\Register.cshtml",
+              "ToolTip": "C:\\Onichip\\Onichip\\Onichip\\Views\\Usuarios\\Register.cshtml",
+              "RelativeToolTip": "Onichip\\Views\\Usuarios\\Register.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T16:49:08.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Onichip\\Onichip\\Onichip\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Onichip\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Onichip\\Onichip\\Onichip\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Onichip\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T14:37:10.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Onichip\\Onichip\\Onichip\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Onichip\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Onichip\\Onichip\\Onichip\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Onichip\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T14:07:09.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "navbar.css",
+              "DocumentMoniker": "C:\\Onichip\\Onichip\\Onichip\\Content\\navbar.css",
+              "RelativeDocumentMoniker": "Onichip\\Content\\navbar.css",
+              "ToolTip": "C:\\Onichip\\Onichip\\Onichip\\Content\\navbar.css",
+              "RelativeToolTip": "Onichip\\Content\\navbar.css",
+              "ViewState": "AgIAAE4BAAAAAAAAAAAqwG0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-20T13:41:26.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Site.css",
+              "DocumentMoniker": "C:\\Onichip\\Onichip\\Onichip\\Content\\Site.css",
+              "RelativeDocumentMoniker": "Onichip\\Content\\Site.css",
+              "ToolTip": "C:\\Onichip\\Onichip\\Onichip\\Content\\Site.css",
+              "RelativeToolTip": "Onichip\\Content\\Site.css",
+              "ViewState": "AgIAAOIAAAAAAAAAAAAAACQBAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-20T13:39:25.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MascotasController.cs",
+              "DocumentMoniker": "C:\\Onichip\\Onichip\\Onichip\\Controllers\\MascotasController.cs",
+              "RelativeDocumentMoniker": "Onichip\\Controllers\\MascotasController.cs",
+              "ToolTip": "C:\\Onichip\\Onichip\\Onichip\\Controllers\\MascotasController.cs",
+              "RelativeToolTip": "Onichip\\Controllers\\MascotasController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T13:06:39.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Onichip\\Onichip\\Onichip\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "Onichip\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Onichip\\Onichip\\Onichip\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "Onichip\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T13:05:57.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "C:\\Onichip\\Onichip\\Onichip\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "Onichip\\Migrations\\Configuration.cs",
+              "ToolTip": "C:\\Onichip\\Onichip\\Onichip\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "Onichip\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAApwDkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T12:53:41.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Onichip\\Onichip\\Onichip\\Views\\Usuarios\\Login.cshtml",
+              "RelativeDocumentMoniker": "Onichip\\Views\\Usuarios\\Login.cshtml",
+              "ToolTip": "C:\\Onichip\\Onichip\\Onichip\\Views\\Usuarios\\Login.cshtml",
+              "RelativeToolTip": "Onichip\\Views\\Usuarios\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T16:59:59.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Onichip\\Onichip\\Onichip\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Onichip\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Onichip\\Onichip\\Onichip\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Onichip\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAUwIsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T12:34:07.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Onichip\\Onichip\\Onichip\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "Onichip\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Onichip\\Onichip\\Onichip\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "Onichip\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T12:48:17.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Onichip\\Onichip\\Onichip\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Onichip\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Onichip\\Onichip\\Onichip\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Onichip\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T12:31:42.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "202511201254188_Initial.cs",
+              "DocumentMoniker": "C:\\Onichip\\Onichip\\Onichip\\Migrations\\202511201254188_Initial.cs",
+              "RelativeDocumentMoniker": "Onichip\\Migrations\\202511201254188_Initial.cs",
+              "ToolTip": "C:\\Onichip\\Onichip\\Onichip\\Migrations\\202511201254188_Initial.cs",
+              "RelativeToolTip": "Onichip\\Migrations\\202511201254188_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T12:54:34.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Onichip\\Onichip\\Onichip\\Web.config",
+              "RelativeDocumentMoniker": "Onichip\\Web.config",
+              "ToolTip": "C:\\Onichip\\Onichip\\Onichip\\Web.config",
+              "RelativeToolTip": "Onichip\\Web.config",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEUAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-20T12:50:36.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OnichipDbContext.cs",
+              "DocumentMoniker": "C:\\Onichip\\Onichip\\Onichip\\Models\\OnichipDbContext.cs",
+              "RelativeDocumentMoniker": "Onichip\\Models\\OnichipDbContext.cs",
+              "ToolTip": "C:\\Onichip\\Onichip\\Onichip\\Models\\OnichipDbContext.cs",
+              "RelativeToolTip": "Onichip\\Models\\OnichipDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T12:46:28.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Mascota.cs",
+              "DocumentMoniker": "C:\\Onichip\\Onichip\\Onichip\\Models\\Mascota.cs",
+              "RelativeDocumentMoniker": "Onichip\\Models\\Mascota.cs",
+              "ToolTip": "C:\\Onichip\\Onichip\\Onichip\\Models\\Mascota.cs",
+              "RelativeToolTip": "Onichip\\Models\\Mascota.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T12:35:29.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Onichip\\Onichip\\Onichip\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Onichip\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Onichip\\Onichip\\Onichip\\Models\\Usuario.cs",
+              "RelativeToolTip": "Onichip\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T12:34:55.511Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

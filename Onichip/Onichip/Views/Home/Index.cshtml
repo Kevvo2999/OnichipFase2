@@ -1,0 +1,57 @@
+﻿@{
+    ViewBag.Title = "OniChip - Inicio";
+}
+<link href="~/Content/Site.css" rel="stylesheet" />
+
+<main>
+
+    <!-- Hero Section -->
+    <section class="hero-section" aria-labelledby="aspnetTitle">
+        <h1 id="title">OniChip</h1>
+        <p class="lead">
+            Sistema de gestión veterinaria para control de usuarios, mascotas y administración general.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="~/Usuarios/Login" class="btn-apple">Iniciar Sesión</a>
+            <a href="~/Usuarios/Create" class="btn-apple-secondary">Crear Cuenta</a>
+        </div>
+    </section>
+
+
+    <!-- Feature Cards -->
+    <div class="cards-container">
+
+        <!-- Card 1 -->
+        <section class="feature-card" aria-labelledby="gestionUsuarios">
+            <h2 id="gestionUsuarios">Gestión de Usuarios</h2>
+            <p>
+                El administrador puede crear, editar y eliminar usuarios del sistema, como veterinarios
+                o personal encargado. Los usuarios NO pueden asignarse roles por sí mismos.
+            </p>
+            <a class="btn-apple-secondary" href="~/Usuarios/Index">Ir a Usuarios</a>
+        </section>
+
+        <!-- Card 2 -->
+        <section class="feature-card" aria-labelledby="gestionMascotas">
+            <h2 id="gestionMascotas">Gestión de Mascotas</h2>
+            <p>
+                Registro y administración de mascotas: nombre, especie, raza, fecha de nacimiento y más.
+                Acceso restringido según rol.
+            </p>
+            <a class="btn-apple-secondary" href="~/Mascotas/Index">Ir a Mascotas</a>
+        </section>
+
+        <!-- Card 3 -->
+        <section class="feature-card" aria-labelledby="seguridad">
+            <h2 id="seguridad">Seguridad</h2>
+            <p>
+                Sistema basado en roles: solo administradores pueden gestionar usuarios y veterinarios.
+                Los veterinarios tienen acceso únicamente a funciones asignadas.
+            </p>
+            <a class="btn-apple-secondary" href="~/Home/About">Más información</a>
+        </section>
+
+    </div>
+
+</main>

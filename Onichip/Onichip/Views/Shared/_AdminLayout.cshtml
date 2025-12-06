@@ -1,0 +1,24 @@
+﻿@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Panel Administrador</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/css/bootstrap.min.css" />
+</head>
+<body>
+    <nav class="navbar navbar-dark bg-dark">
+        <a class="navbar-brand" href="/Admin">Panel Admin</a>
+        <ul class="navbar-nav flex-row">
+            <li class="nav-item mx-2"><a class="nav-link" href="/Mascotas">Mascotas</a></li>
+            <li class="nav-item mx-2"><a class="nav-link" href="/Usuarios">Usuarios</a></li>
+            <li class="nav-item mx-2"><a class="nav-link" href="/Auth/Logout">Salir</a></li>
+        </ul>
+    </nav>
+
+    <div class="container mt-4">
+        @RenderBody()
+    </div>
+</body>
+</html>

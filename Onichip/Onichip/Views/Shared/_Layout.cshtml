@@ -1,0 +1,126 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - Mi aplicación ASP.NET</title>
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+    <link href="~/Content/navbar.css" rel="stylesheet" />
+</head>
+<body>
+    <!-- Navbar Moderno -->
+    <nav class="modern-navbar">
+        <div class="navbar-container">
+            <!-- Logo -->
+            @Html.ActionLink("Nombre de la aplicación", "Index", "Home", new { area = "" }, new { @class = "navbar-logo" })
+
+            <!-- Menú de navegación -->
+            <ul class="navbar-menu">
+                <li class="nav-item">
+                    @Html.ActionLink("Inicio", "Index", "Home", new { area = "" }, new { @class = "nav-link" })
+                </li>
+
+                <!-- Item con dropdown (ejemplo con Productos) -->
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">
+                        Productos
+                        <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                            <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </a>
+                    <!-- Menú desplegable -->
+                    <div class="dropdown-menu">
+                        <a href="#" class="dropdown-item">Perros</a>
+                        <a href="#" class="dropdown-item">Gatos</a>
+                        <a href="#" class="dropdown-item">Accesorios</a>
+                    </div>
+                </li>
+
+                <li class="nav-item">
+                    @Html.ActionLink("Acerca de", "About", "Home", new { area = "" }, new { @class = "nav-link" })
+                </li>
+
+                <li class="nav-item">
+                    @Html.ActionLink("Contacto", "Contact", "Home", new { area = "" }, new { @class = "nav-link" })
+                </li>
+            </ul>
+
+            <!-- Botones de autenticación -->
+            <div class="navbar-auth">
+                @Html.ActionLink("Iniciar Sesión", "Login", "Account", new { area = "" }, new { @class = "btn-login" })
+                @Html.ActionLink("Crear Cuenta", "Register", "Account", new { area = "" }, new { @class = "btn-register" })
+            </div>
+
+            <!-- Botón hamburguesa para móvil -->
+            <button class="navbar-toggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Contenido principal -->
+    <div class="container body-content main-content">
+        @RenderBody()
+
+        <!-- Footer moderno -->
+        <hr />
+        <footer class="modern-footer">
+            <p>&copy; @DateTime.Now.Year - Mi aplicación ASP.NET</p>
+        </footer>
+    </div>
+
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+    @RenderSection("scripts", required: false)
+
+    <!-- Script para el menú desplegable y móvil -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Toggle para móvil
+            const navbarToggle = document.querySelector('.navbar-toggle');
+            const navbarMenu = document.querySelector('.navbar-menu');
+
+            if (navbarToggle) {
+                navbarToggle.addEventListener('click', function () {
+                    navbarMenu.classList.toggle('active');
+                    navbarToggle.classList.toggle('active');
+                });
+            }
+
+            // Dropdown functionality
+            const dropdowns = document.querySelectorAll('.dropdown');
+
+            dropdowns.forEach(dropdown => {
+                const toggle = dropdown.querySelector('.dropdown-toggle');
+
+                toggle.addEventListener('click', function (e) {
+                    e.preventDefault();
+
+                    // Cerrar otros dropdowns
+                    dropdowns.forEach(other => {
+                        if (other !== dropdown) {
+                            other.classList.remove('active');
+                        }
+                    });
+
+                    // Toggle del dropdown actual
+                    dropdown.classList.toggle('active');
+                });
+            });
+
+            // Cerrar dropdown al hacer click fuera
+            document.addEventListener('click', function (e) {
+                if (!e.target.closest('.dropdown')) {
+                    dropdowns.forEach(dropdown => {
+                        dropdown.classList.remove('active');
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
